@@ -1,6 +1,6 @@
 openapi: 3.0.0
 info:
-  title: AI-Powered Campus Issue Management System API
+  title: CampusDesk API
   version: 1.0.0
   description: "Production-ready RESTful API for AI-powered campus issue reporting, intelligent incident classification, automated department assignment, duplicate detection, resolution support, and end-to-end issue lifecycle management within academic institutions."
   contact:
