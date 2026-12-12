@@ -276,6 +276,7 @@ AI-Powered-Campus-Issue-Management-System/
 │   ├── package.json
 │   └── tsconfig.json
 │
+├── screenshots/
 ├── .gitignore
 ├── README.md
 └── LICENSE
