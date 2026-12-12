@@ -372,6 +372,7 @@ GROQ_API_KEY=
 
 | Variable                | Description                                                                     | Required                |
 | ----------------------- | ------------------------------------------------------------------------------- | ----------------------- |
+| `VITE_API_URL`          | Backend URL for relevant client configuration                                   | Yes                     |
 | `NODE_ENV`              | Application environment, such as development or production                      | Yes                     |
 | `PORT`                  | Port used by the backend server                                                 | Yes                     |
 | `MONGO_URL`             | MongoDB connection string                                                       | Yes                     |
@@ -383,8 +384,6 @@ GROQ_API_KEY=
 | `CLOUDINARY_API_KEY`    | Cloudinary API key                                                              | Yes, for image uploads  |
 | `CLOUDINARY_API_SECRET` | Cloudinary API secret                                                           | Yes, for image uploads  |
 | `GROQ_API_KEY`          | API key used to access Groq models                                              | Yes, for AI features    |
-
-> If the frontend requires an environment variable for the backend API URL, add its actual variable name and an example value to this section. Do not assume the variable name shown in other projects is the one used here. Never commit real secrets. Provide a `.env.example` file containing variable names but no credentials.
 
 ---
 
@@ -421,8 +420,6 @@ From the `client/` directory, use the scripts defined in its `package.json`. For
 ```bash
 npm run dev
 ```
-
-> Confirm the frontend commands against `client/package.json` and include only scripts that are actually configured.
 
 ---
 
@@ -464,8 +461,9 @@ Implemented security mechanisms include:
 - Zod validation for incoming data.
 - Email verification and password recovery workflows.
 - Account activation and deactivation controls.
-
-> Add other mechanisms, such as rate limiting or specific cookie and CORS settings, only if they are implemented in the application.
+- Cookie security configuration with appropriate HTTP-only, Secure, and SameSite attributes.
+- Rate limiting to restrict excessive requests and help prevent API abuse.
+- CORS configuration to control permitted frontend origins and support credential-based requests.
 
 ---
 
