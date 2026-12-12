@@ -158,7 +158,7 @@ The project uses the following technologies and services.
 | Zod                   | Request data validation                          |
 | JSON Web Tokens (JWT) | User authentication                              |
 | bcryptjs              | Password hashing                                 |
-| Nodemailer            | Email delivery                                   |
+| Brevo                 | Email delivery                                   |
 
 ## Artificial Intelligence
 
@@ -293,7 +293,7 @@ Ensure the following are available before setting up the project:
 - A MongoDB database and connection string.
 - A Groq API key.
 - Cloudinary account credentials.
-- Gmail account credentials configured for application email delivery.
+- Brevo account credentials configured for application email delivery.
 
 ---
 
@@ -515,7 +515,7 @@ The application was evaluated through functional checks of its main modules and 
 
 - **UI Testing:** Checked forms, navigation, dashboards, issue reporting, and role-specific functionality.
 - **Database Testing:** Checked data creation, retrieval, updates, soft deletion, and stored relationships.
-- **Integration Testing:** Checked communication between the frontend, backend, MongoDB, AI services, Cloudinary, and Nodemailer.
+- **Integration Testing:** Checked communication between the frontend, backend, MongoDB, AI services, Cloudinary, and Brevo.
 - **System Testing:** Checked complete workflows such as registration, authentication, issue submission, AI analysis, administrative review, staff assignment, and issue resolution.
 
 ### API Testing
