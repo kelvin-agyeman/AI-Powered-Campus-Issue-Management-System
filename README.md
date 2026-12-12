@@ -368,6 +368,12 @@ CLOUDINARY_API_SECRET=
 GROQ_API_KEY=
 ```
 
+Create a `.env` file inside the `client/` directory for production builds:
+
+```env
+VITE_API_URL=
+```
+
 ### Environment Variable Reference
 
 | Variable                | Description                                                                     | Required                |
