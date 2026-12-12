@@ -1,6 +1,6 @@
 # AI-Powered Campus Issue Management System (CampusDesk)
 
-[![Node.js](https://img.shields.io/badge/Node.js-22.x-green.svg)](https://nodejs.org) [![Express](https://img.shields.io/badge/Express-5.x-blue.svg)](https://expressjs.com) [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)](https://www.typescriptlang.org) [![MongoDB](https://img.shields.io/badge/MongoDB-Database-green.svg)](https://www.mongodb.com) [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node.js](https://img.shields.io/badge/Node.js-22.x-green.svg)](https://nodejs.org) [![Express](https://img.shields.io/badge/Express-5.x-blue.svg)](https://expressjs.com) [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue.svg)](https://www.typescriptlang.org) [![React](https://img.shields.io/badge/React-19.x-61DAFB.svg)](https://react.dev) [![MongoDB](https://img.shields.io/badge/MongoDB-Database-green.svg)](https://www.mongodb.com) [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > CampusDesk is an AI-powered campus issue management platform that helps students report campus-related problems and enables administrators and staff to review, assign, track, and resolve them through a centralized system.
 
