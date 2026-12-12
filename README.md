@@ -58,7 +58,7 @@ CampusDesk also includes role-based access, email and in-app notifications, imag
 - [Deployment](#deployment)
 - [Available Scripts](#available-scripts)
 - [Future Improvements](#future-improvements)
-- [Contributing](#contributing)
+- [Contributions](#contributions)
 - [Author](#author)
 - [License](#license)
 
@@ -570,7 +570,7 @@ Potential future enhancements include:
 
 ---
 
-# Contributing
+# Contributions
 
 Contributions, suggestions, and bug reports are welcome.
 
