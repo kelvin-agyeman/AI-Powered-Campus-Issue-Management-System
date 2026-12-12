@@ -424,7 +424,7 @@ The backend was deployed on Render
 
 **Kelvin Oppong Agyeman**
 
-Software Engineer | Backend Development
+Software Engineer | Backend Engineering
 
 - **GitHub:** [GitHub Profile](https://github.com/kelvin-agyeman)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kelvin-agyeman-83b2142a7)
