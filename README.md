@@ -593,8 +593,9 @@ To contribute:
 
 # Author
 
-**Kelvin Oppong Agyeman**  
-Software Engineer | Backend Engineering
+**Kelvin Oppong Agyeman**
+  
+Software Engineer | Backend Development
 
 - **GitHub:** [GitHub Profile](https://github.com/kelvin-agyeman)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/kelvin-agyeman-83b2142a7)
